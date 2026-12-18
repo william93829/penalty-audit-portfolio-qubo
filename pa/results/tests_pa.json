@@ -1,0 +1,41 @@
+{
+ "results": {
+  "T1 generator n=16 bitwise equal to P0/B2": {
+   "ok": true,
+   "info": ""
+  },
+  "T2 exhaustive method1 (C Gray) == method2 (numpy)": {
+   "ok": true,
+   "info": "N16K4:amin_rel=2.4e-13 N20K10:amin_rel=5.2e-14 N24K6:amin_rel=7.5e-15 N24K12:amin_rel=1.3e-10"
+  },
+  "T3 A_min property and A_min <= F (N=16, 20)": {
+   "ok": true,
+   "info": ""
+  },
+  "T4 H7 formula (loop) and H1 formula": {
+   "ok": true,
+   "info": "H7/Amin=14.70 H1/Amin=171.6 H3/Amin=11.20 H5/Amin=0.91"
+  },
+  "T5 rank percentile (optimum=0, worst=(n-1)/n, brute force)": {
+   "ok": true,
+   "info": ""
+  },
+  "T6 QAOA: probabilities sum to 1, uniform at zero angles, matches PennyLane": {
+   "ok": true,
+   "info": "PennyLane 0.45.1 max diff 1.7e-16"
+  },
+  "T7 QUBO->Ising energy differences agree": {
+   "ok": true,
+   "info": ""
+  },
+  "T8 (v2) H8/H9 brute force, A_min closed form vs direct, H10 vs Qiskit": {
+   "ok": true,
+   "info": "H10 qiskit=1.122112806 ours=1.122112806"
+  },
+  "T9 (12/12) dual-aligned schedule": {
+   "ok": true,
+   "info": "seed 31001: hot(128)/hot(64)=0.508, hit@1.1=0.99; seed 31002: hot(128)/hot(64)=0.502, hit@1.1=1.00"
+  }
+ },
+ "allok": true
+}

@@ -1,0 +1,22 @@
+{
+ "reproduction": {
+  "max_abs_net": 2.220446049250313e-16,
+  "max_abs_turn": 2.220446049250313e-16,
+  "n_series": 678
+ },
+ "independent": {
+  "max_abs_net": 6.661338147750939e-16,
+  "max_abs_gross": 5.238864897449957e-16,
+  "max_abs_turn": 8.881784197001252e-16,
+  "worst": [
+   "1-20|0",
+   "R@10|20264215"
+  ]
+ },
+ "known_answer": {
+  "buy_and_hold": 8.881784197001252e-16,
+  "equal_weight_first_period": 3.677613769070831e-16,
+  "zero_cost_net_equals_gross": 0.0
+ },
+ "seconds": 947.4669725894928
+}

@@ -1,0 +1,15 @@
+tests_pa 11
+run_test 2250
+analyze 3
+verify 257
+figs 1
+b2_bestofk 138
+b2_analyze 0
+random_baseline 20
+c1prime 35
+ext_checks 15
+ext_test 940
+ext_analyze 8
+b1_stats 2
+b1_backtest 951
+c2_units 2

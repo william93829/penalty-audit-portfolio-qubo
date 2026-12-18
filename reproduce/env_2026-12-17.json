@@ -1,0 +1,21 @@
+{
+ "python": "3.13.18",
+ "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+ "wsl": true,
+ "os": "Ubuntu 24.04.5 LTS",
+ "cpu": "13th Gen Intel(R) Core(TM) i5-13500",
+ "logical_cpus": 20,
+ "mem_gb": 15.5,
+ "gcc": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0",
+ "packages": {
+  "numpy": "2.5.3",
+  "pandas": "3.0.5",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2",
+  "pyarrow": "26.0.1",
+  "neal": "0.6.0",
+  "dimod": "0.12.24",
+  "torch": "2.16.0+cpu",
+  "simulated_bifurcation": "2.0.0"
+ }
+}

@@ -1,0 +1,19 @@
+# Versions used for the results in this repository (Python 3.13.18, Ubuntu 24.04.5 under WSL2, gcc 13.3.0).
+# Install the CPU build of PyTorch FIRST, otherwise simulated-bifurcation pulls a CUDA build from PyPI:
+#   pip install torch==2.16.0 --index-url https://download.pytorch.org/whl/cpu
+#   pip install -r requirements.txt
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+matplotlib==3.11.2
+pyarrow==26.0.1
+openpyxl
+requests
+dwave-neal==0.6.0
+# dwave-neal 0.6.0 only re-exports the sampler of dwave-samplers, so pin the package that actually runs
+dwave-samplers==1.9.0
+dimod==0.12.24
+pennylane==0.45.1
+qiskit-optimization==0.7.0
+qiskit-finance==0.4.1
+simulated-bifurcation==2.0.0
